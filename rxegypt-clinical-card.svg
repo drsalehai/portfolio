@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050517"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg3)"/>
+  <circle cx="640" cy="110" r="150" fill="#a855f7" fill-opacity="0.16"/>
+  <circle cx="160" cy="300" r="150" fill="#38bdf8" fill-opacity="0.14"/>
+  <rect x="44" y="42" width="712" height="316" rx="22" fill="#0f172a" fill-opacity="0.78" stroke="#818cf8" stroke-opacity="0.32" stroke-width="1.5"/>
+  <rect x="76" y="74" width="215" height="30" rx="15" fill="#6366f1" fill-opacity="0.18" stroke="#818cf8" stroke-opacity="0.45"/>
+  <text x="183" y="94" fill="#c7d2fe" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">CLINICAL DECISION SUPPORT</text>
+  <text x="76" y="160" fill="#ffffff" font-family="Poppins, Segoe UI, sans-serif" font-size="36" font-weight="700">Dosing &amp; ANSM DDI Engine</text>
+  <text x="76" y="196" fill="#cbd5e1" font-family="Poppins, Segoe UI, sans-serif" font-size="17">Separated Adult &amp; Pediatric Calculators + Bilingual Interaction Cards</text>
+  <rect x="76" y="228" width="166" height="34" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.3"/>
+  <text x="159" y="250" fill="#bae6fd" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Adult vs. Pediatric</text>
+  <rect x="254" y="228" width="184" height="34" rx="10" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.35"/>
+  <text x="346" y="250" fill="#c7d2fe" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">AR / EN ANSM Cards</text>
+  <rect x="450" y="228" width="174" height="34" rx="10" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.35"/>
+  <text x="537" y="250" fill="#e9d5ff" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Fast Monograph Search</text>
+  <rect x="76" y="294" width="632" height="4" rx="2" fill="url(#accent3)" fill-opacity="0.7"/>
+  <text x="76" y="328" fill="#94a3b8" font-family="Poppins, Segoe UI, sans-serif" font-size="14">Built for Clinical Safety • Local Reference Engine in RxEgypt</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0a1636"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg1)"/>
+  <circle cx="670" cy="70" r="160" fill="#0ea5e9" fill-opacity="0.14"/>
+  <circle cx="120" cy="350" r="140" fill="#6366f1" fill-opacity="0.18"/>
+  <rect x="44" y="42" width="712" height="316" rx="22" fill="#0f172a" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.5"/>
+  <rect x="76" y="74" width="160" height="30" rx="15" fill="#0ea5e9" fill-opacity="0.18" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="156" y="94" fill="#7dd3fc" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">FEATURED #1 • v4.3.0</text>
+  <text x="76" y="162" fill="#ffffff" font-family="Poppins, Segoe UI, sans-serif" font-size="48" font-weight="700">RxEgypt</text>
+  <text x="76" y="198" fill="#cbd5e1" font-family="Poppins, Segoe UI, sans-serif" font-size="18">Clinical Reference, ANSM Interaction Checker &amp; Offline Pharmacy Suite</text>
+  <rect x="76" y="232" width="142" height="34" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.3"/>
+  <text x="147" y="254" fill="#bae6fd" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Egyptian Drug Index</text>
+  <rect x="230" y="232" width="128" height="34" rx="10" fill="#1e293b" stroke="#6366f1" stroke-opacity="0.35"/>
+  <text x="294" y="254" fill="#c7d2fe" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">ANSM DDI Engine</text>
+  <rect x="370" y="232" width="162" height="34" rx="10" fill="#1e293b" stroke="#a855f7" stroke-opacity="0.35"/>
+  <text x="451" y="254" fill="#e9d5ff" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Adult &amp; Pediatric Dosing</text>
+  <rect x="544" y="232" width="164" height="34" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.3"/>
+  <text x="626" y="254" fill="#7dd3fc" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Web • Android • Windows</text>
+  <rect x="76" y="294" width="632" height="4" rx="2" fill="url(#accent1)" fill-opacity="0.7"/>
+  <text x="76" y="328" fill="#94a3b8" font-family="Poppins, Segoe UI, sans-serif" font-size="14">rxegypt.online • Built by Dr. Mohamed Said Saleh</text>
+</svg>

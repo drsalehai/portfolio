@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg2)"/>
+  <circle cx="650" cy="320" r="170" fill="#0ea5e9" fill-opacity="0.14"/>
+  <circle cx="140" cy="80" r="130" fill="#3b82f6" fill-opacity="0.15"/>
+  <rect x="44" y="42" width="712" height="316" rx="22" fill="#0b1224" fill-opacity="0.82" stroke="#0ea5e9" stroke-opacity="0.3" stroke-width="1.5"/>
+  <rect x="76" y="74" width="215" height="30" rx="15" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.4"/>
+  <text x="183" y="94" fill="#7dd3fc" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">DESKTOP &amp; MOBILE SYNC</text>
+  <text x="76" y="160" fill="#ffffff" font-family="Poppins, Segoe UI, sans-serif" font-size="38" font-weight="700">RxEgypt Pharmacy System</text>
+  <text x="76" y="196" fill="#cbd5e1" font-family="Poppins, Segoe UI, sans-serif" font-size="17">Offline-First Inventory, Operations &amp; Shift Management</text>
+  <rect x="76" y="228" width="110" height="34" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.3"/>
+  <text x="131" y="250" fill="#bae6fd" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Inventory</text>
+  <rect x="198" y="228" width="110" height="34" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.3"/>
+  <text x="253" y="250" fill="#bae6fd" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Shortages</text>
+  <rect x="320" y="228" width="114" height="34" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.3"/>
+  <text x="377" y="250" fill="#bae6fd" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Purchases</text>
+  <rect x="446" y="228" width="102" height="34" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.3"/>
+  <text x="497" y="250" fill="#bae6fd" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Returns</text>
+  <rect x="560" y="228" width="148" height="34" rx="10" fill="#1e293b" stroke="#6366f1" stroke-opacity="0.4"/>
+  <text x="634" y="250" fill="#c7d2fe" font-family="Poppins, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="middle">Shifts &amp; Sync</text>
+  <rect x="76" y="294" width="632" height="4" rx="2" fill="url(#accent2)" fill-opacity="0.7"/>
+  <text x="76" y="328" fill="#94a3b8" font-family="Poppins, Segoe UI, sans-serif" font-size="14">IndexedDB / Dexie + Bidirectional Sync • White &amp; Medical Blue UI</text>
+</svg>
